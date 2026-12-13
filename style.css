@@ -6,8 +6,14 @@ nav,.heading,.line,footer {display:flex;align-items:center;justify-content:space
 nav {padding:18px 0;gap:28px}
 a {color:#235744;text-decoration:none}
 nav a:hover,footer a:hover {text-decoration:underline}
-.brand {margin-right:auto;font-size:20px;font-weight:bold;letter-spacing:-1px}
-.brand span {display:inline-block;text-align:center;border-radius:10px 10px 15px 15px;background:#155f49;color:#fff;width:34px;margin-right:9px}
+//.brand {margin-right:auto;font-size:20px;font-weight:bold;letter-spacing:-1px}
+.brand img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 9px;
+}
 .hero {margin:28px 0 22px;display:grid;grid-template-columns:55% 45%;align-items:center;background:#def1e9;border-radius:22px;overflow:hidden}
 .hero div {padding:36px 0 36px 40px}
 .hero picture {width:100%;align-self:end}
