@@ -6,7 +6,7 @@ nav,.heading,.line,footer {display:flex;align-items:center;justify-content:space
 nav {padding:18px 0;gap:28px}
 a {color:#235744;text-decoration:none}
 nav a:hover,footer a:hover {text-decoration:underline}
-//.brand {margin-right:auto;font-size:20px;font-weight:bold;letter-spacing:-1px}
+.brand {margin-right:auto;font-size:20px;font-weight:bold;letter-spacing:-1px}
 .brand img {
     width: 40px;
     height: 40px;
